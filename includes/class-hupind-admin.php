@@ -4,7 +4,7 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 class HUPIND_Admin {
 
     /** Versión de hup-ui copiada en hup-ui/ (sistema de diseño HUP). */
-    const UI_VERSION = '1.4.0';
+    const UI_VERSION = '1.5.0';
 
     /** Color propio del plugin: solo el ícono del header. */
     const COLOR = '#15803d';
@@ -96,7 +96,7 @@ class HUPIND_Admin {
             'cache'      => [ 'Caché', 'dashicons-database', 'Configura cada cuánto se actualizan los datos.' ],
             'guide'      => [ 'Guía', 'dashicons-book', 'Aprende a publicar y personalizar los indicadores.' ],
             // Siempre la última, tras un separador.
-            'otros'      => [ 'Otros plugins HUP', 'dashicons-admin-plugins', 'Más plugins gratuitos de HUP para tu sitio WordPress.' ],
+            'otros'      => [ 'Más de HUP', 'dashicons-admin-plugins', 'Más plugins gratuitos de HUP para tu sitio WordPress.' ],
         ];
         $allowed_tabs = array_keys( $hupind_sections );
         // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Solo lectura del tab activo para mostrar; no procesa datos ni tiene efectos secundarios.

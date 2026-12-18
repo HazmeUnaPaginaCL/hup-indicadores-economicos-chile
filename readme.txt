@@ -4,7 +4,7 @@ Tags: chile, currency, exchange rate, uf, economy
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -108,6 +108,9 @@ Configurable per indicator from the admin screen (0 to 4 decimals).
 
 == Changelog ==
 
+= 1.3.1 =
+* Changed: the "Otros plugins HUP" section is now called "Más de HUP".
+
 = 1.3.0 =
 * Changed: the panel now lives under Tools → HUP - Indicadores Económicos. Existing links keep working.
 * Changed: "Limpiar caché" is now "Actualizar ahora", in the Caché tab. It does the same: it asks mindicador.cl for today's values and keeps the last valid copy if it does not respond.
@@ -154,6 +157,9 @@ Configurable per indicator from the admin screen (0 to 4 decimals).
 * No CSS on the frontend — BEM design ready to style. Compatible with Bricks Builder and Elementor.
 
 == Upgrade Notice ==
+
+= 1.3.1 =
+Admin panel only: the last section is now called "Más de HUP". No settings change.
 
 = 1.3.0 =
 The panel moves to Tools → HUP - Indicadores Económicos. No settings change.

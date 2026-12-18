@@ -60,6 +60,7 @@ $hupind_sections    = $hupind_sections ?? [];
                 require HUPIND_PATH . 'templates/admin/tab-guide.php';
                 break;
             case 'otros':
+                echo '<div class="hup-group-label">Otros plugins HUP</div>';
                 $hupind_otros = include HUPIND_PATH . 'hup-ui/otros-plugins.php';
                 if ( is_callable( $hupind_otros ) ) {
                     $hupind_otros( 'hup-indicadores-economicos-chile' );
